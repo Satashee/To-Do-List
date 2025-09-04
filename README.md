@@ -17,7 +17,7 @@ No backend, no tracking — all your tasks are stored in your browser’s **loca
 - Works offline — just open `index.html`
 
 ## 🚀 Deployment
-
+- URL : https://to-do-list-git-main-satashees-projects.vercel.app/
 ## 📦 Export/Import
 
 - Export: Save tasks as todo-export.json.
